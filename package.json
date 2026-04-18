@@ -1,0 +1,28 @@
+{
+  "name": "seismophone",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "description": "A tiny instrument for the restless earth — play live USGS earthquakes as bell tones on a pastel globe.",
+  "homepage": "https://github.com/celine/seismophone#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/celine/seismophone.git"
+  },
+  "dependencies": {
+    "d3-array": "^3.2.4",
+    "d3-geo": "^3.1.1",
+    "topojson-client": "^3.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^5.4.10"
+  }
+}
